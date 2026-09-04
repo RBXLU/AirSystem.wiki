@@ -14,6 +14,7 @@
 * [[Air Raid Alarm]]
 
 **Playing**
+* [[Crafting]]
 * [[Flying a Drone]]
 * [[Impact and Damage]]
 * [[Commands]]

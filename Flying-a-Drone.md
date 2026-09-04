@@ -1,5 +1,7 @@
 # Flying a drone
 
+Craft the aircraft, a remote control and a world map first — see [[Crafting]].
+
 ## 1. Mark the target
 
 Right click the **world map**. It draws the terrain from above around you.

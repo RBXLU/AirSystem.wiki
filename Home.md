@@ -8,6 +8,7 @@ dependency — the mod runs with or without it.
 
 ## Start here
 
+* **[[Crafting]]** — every recipe, and what an aircraft actually costs.
 * **[[Flying a Drone]]** — from placing the aircraft to landing it again.
 * **[[Drones]]** — all twenty types with their performance.
 * **[[Air Defence]]** — the guns, IFF and how automatic fire misses.
